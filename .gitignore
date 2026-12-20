@@ -1,0 +1,18 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 编辑器配置
+.idea/
+.vscode/
+
+# 虚拟环境
+venv/
+.venv/
+
+# 摄像头调试抓拍(含本人照片,不上传)
+data/cam_*.png
+data/last_capture.png
+
+# 运行时生成的用户数据(可选)
+data/memory.json
